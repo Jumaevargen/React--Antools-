@@ -1,0 +1,136 @@
+#popular {
+  padding: 50px 0;
+}
+
+.popular-text {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 20px;
+  text-align: center;
+  margin-bottom: 50px;
+  h1 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    font-size: 48px;
+    color: white;
+  }
+  p {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    font-size: 18px;
+    color: rgba(255, 255, 255, 0.55);
+  }
+}
+
+.popularBlock {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  .card-description {
+    font-family: Poppins;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 32px;
+    color: #ffffff8c;
+  }
+}
+
+.popular-card {
+  display: flex;
+  align-items: start;
+  justify-content: center;
+  flex-direction: column;
+  gap: 20px;
+  width: 392px;
+  height: 294px;
+  padding: 30px;
+  border: none;
+  border-radius: 20px;
+  background: #1e252b;
+  transition: 0.3s ease;
+  &:hover {
+    transform: translateY(-5px);
+    backdrop-filter: blur(50px);
+    background: #28323a;
+
+    .visit-btn {
+      width: 106px;
+      height: 42px;
+      background: rgba(255, 110, 48, 1);
+      border: none;
+      border-radius: 10px;
+    }
+  }
+
+  .card-header {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    img {
+      width: 64px;
+      height: 64px;
+    }
+    .card-title {
+      h3 {
+        font-family: Poppins;
+        font-weight: 500;
+        font-size: 24px;
+        color: white;
+      }
+      span {
+        font-family: Poppins;
+        font-weight: 400;
+        font-size: 18px;
+        color: #ffa5378c;
+      }
+    }
+  }
+
+  .card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    button {
+      font-family: Poppins;
+      font-weight: 600;
+      font-size: 16px;
+      color: #ffffff8c;
+      background: transparent;
+      width: 106px;
+      height: 42px;
+      border: none;
+      border-radius: 10px;
+      background: transparent;
+    }
+  }
+}
+
+.popularBtnEnd {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 50px;
+  button {
+    font-family: Poppins;
+    font-weight: 500;
+    font-size: 18px;
+    color: rgba(255, 110, 48, 1);
+    background: transparent;
+    border: 2px solid rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    width: 184px;
+    height: 64px;
+    transition: 0.3s ease;
+    &:hover {
+      background: rgba(255, 110, 48, 1);
+      color: white;
+      border: 2px solid transparent;
+      transform: scale(1.03);
+      border-radius: 5px;
+    }
+  }
+}

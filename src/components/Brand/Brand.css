@@ -1,0 +1,27 @@
+#brand {
+  padding: 50px 0;
+  .brand {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 50px;
+    width: 1224px;
+    height: 253px;
+    backdrop-filter: blur(50px);
+    background: #232b32;
+    border-radius: 20px;
+    h1 {
+      font-family: Poppins;
+      font-weight: 500;
+      font-size: 24px;
+      color: white;
+    }
+  }
+  .brandLogo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 90px;
+  }
+}

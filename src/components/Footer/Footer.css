@@ -1,0 +1,48 @@
+#footer {
+  padding: 50px 0;
+  border-top: 2px solid rgba(255, 255, 255, 0.15);
+}
+
+.footer {
+  display: flex;
+  align-items: start;
+  justify-content: space-between;
+}
+
+.footerLogo {
+  display: flex;
+  align-items: start;
+  flex-direction: column;
+  gap: 20px;
+  h3 {
+    font-family: Poppins;
+    font-weight: 500;
+    font-size: 16px;
+    color: white;
+  }
+  p {
+    font-family: Poppins;
+    font-weight: 400;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.55);
+  }
+}
+
+.footerNav {
+  display: flex;
+  align-items: start;
+  flex-direction: column;
+  gap: 10px;
+  h1 {
+    font-family: Poppins;
+    font-weight: 500;
+    font-size: 20px;
+    color: white;
+  }
+  a {
+    font-family: Poppins;
+    font-weight: 500;
+    font-size: 16px;
+    color: rgba(255, 255, 255, 0.55);
+  }
+}

@@ -1,0 +1,51 @@
+#become {
+  padding: 250px;
+}
+
+.become {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 50px;
+  text-align: center;
+}
+
+.becomeTop {
+  h1 {
+    font-family: Poppins;
+    font-weight: 500;
+    font-size: 48px;
+    color: white;
+  }
+  h2 {
+    margin-top: 20px;
+    font-family: Poppins;
+    font-weight: 500;
+    font-size: 18px;
+    color: rgba(255, 255, 255, 0.55);
+  }
+}
+
+.becomeBottom {
+  position: relative;
+  input {
+    width: 549px;
+    height: 64px;
+    background: rgba(40, 48, 54, 1);
+    border: none;
+    border-radius: 15px;
+    padding: 20px;
+  }
+  button {
+    position: absolute;
+    right: 10px;
+    top: 8px;
+    width: 130px;
+    height: 48px;
+    border: none;
+    border-radius: 10px;
+    background: rgba(255, 110, 48, 1);
+    color: white;
+  }
+}

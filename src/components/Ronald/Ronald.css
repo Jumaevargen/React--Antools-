@@ -1,0 +1,46 @@
+#ronald {
+  padding: 50px 0;
+}
+
+.ronald {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 100px;
+}
+
+.ronald-img {
+  position: relative;
+  .ronald-img-text {
+    position: absolute;
+    right: 0;
+    bottom: 30px;
+    width: 265px;
+    height: 91px;
+    border: none;
+    border-radius: 10px;
+    backdrop-filter: blur(20px);
+    padding: 10px 20px;
+    h1 {
+      font-family: Poppins;
+      font-weight: 500;
+      font-size: 26px;
+      color: white;
+    }
+    h2 {
+      font-family: Poppins;
+      font-weight: 400;
+      font-size: 16px;
+      color: rgba(255, 253, 253, 0.55);
+    }
+  }
+}
+
+.ronaldText {
+  p {
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.78);
+  }
+}

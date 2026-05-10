@@ -1,0 +1,55 @@
+#hero {
+  padding: 50px 0;
+  .hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    .hero-text {
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+      h1 {
+        font-family: Poppins;
+        font-weight: 500;
+        font-size: 50px;
+        color: white;
+      }
+      p {
+        font-family: Poppins;
+        font-weight: 400;
+        font-size: 18px;
+        color: #ffffff8c;
+      }
+      .heroSearch {
+        position: relative;
+        input {
+          width: 498px;
+          height: 64px;
+          border: none;
+          border-radius: 20px;
+          background: #283036;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+        }
+        ::placeholder {
+          padding-left: 20px;
+        }
+        button {
+          position: absolute;
+          right: 70px;
+          top: 8px;
+          font-family: Poppins;
+          font-weight: 600;
+          font-size: 16px;
+          color: white;
+          background: #ff6e30;
+          width: 130px;
+          height: 48px;
+          border: none;
+          border-radius: 10px;
+        }
+      }
+    }
+  }
+}
